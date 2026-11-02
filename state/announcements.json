@@ -1,7 +1,23 @@
 {
- "updated": "2026-11-02T19:34:22+00:00",
+ "updated": "2026-11-02T19:39:34+00:00",
  "source": "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml",
  "items": [
+  {
+   "company": "Ravindra Energy Limited",
+   "link": "https://nsearchives.nseindia.com/corporate/xbrl/SAIIM_23918_WebXMLFile_20261103_003304195.xml",
+   "text": "Ravindra Energy Limited has informed the Exchange about Schedule of Analysts or Institutional Investors Meet",
+   "subject": "Analyst/Investor Meet Para A-XBRL",
+   "time": "2026-11-02T19:03:06+00:00",
+   "symbol": "RELTD"
+  },
+  {
+   "company": "ECL Finance Limited",
+   "link": "https://nsearchives.nseindia.com/content/debt/WDM/EFL676_03112026001729_NSE.pdf",
+   "text": "Confirmation of Redemption/Payment of Interest and Principal",
+   "subject": "Confirmation of Redemption/Payment of Interest and Principal",
+   "time": "2026-11-02T18:48:01+00:00",
+   "symbol": null
+  },
   {
    "company": "Hoac Foods India Limited",
    "link": "https://nsearchives.nseindia.com/corporate/HOAC_02112026235905_HOAC_Res_merged.pdf",
