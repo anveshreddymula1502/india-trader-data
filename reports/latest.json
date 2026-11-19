@@ -1,1 +1,40 @@
-{"date": "2026-11-18", "results_due": {"GVPTECH": "2026-11-20", "BLSPOLY": "2026-11-18", "MUTHOOTMF": "2026-11-19", "SFCTECH": "2026-11-23"}, "important": ["ADVENTHTL", "AONESTEELS", "AYMSYNTEX", "BHARATFORG", "BLSPOLY", "CLEANMAX", "ESCORTS", "EXIDEIND", "FLAIR", "FUSION", "HAPPYFORGE", "IFCI", "IKIO", "INDOMIM", "INSECTICID", "JIOFIN", "JKLAKSHMI", "JSWENERGY", "LAOPALA", "LTFOODS", "MASTERTR", "NDRAUTO", "OIL", "PHOENIXLTD", "PPLPHARMA", "PRESTIGE", "PVSL", "REFEX", "RVNL", "SFCTECH", "STEAMHOUSE", "SYRMA", "UNIDT", "ZETWERK"], "report": "reports/2026-11-18.md"}
+{
+ "date": "2026-11-19",
+ "results_due": {
+  "MUTHOOTMF": "2026-11-19",
+  "GVPTECH": "2026-11-20",
+  "SFCTECH": "2026-11-23",
+  "SETCO": "2026-11-24",
+  "ENRIN": "2026-11-25",
+  "LEXUS": "2026-11-24",
+  "HEADSUP": "2026-11-24"
+ },
+ "important": [
+  "ABDL",
+  "ADVENZYMES",
+  "AMBER",
+  "ANANDRATHI",
+  "BAJEL",
+  "BALAJITELE",
+  "BCLIND",
+  "BETA",
+  "CEWATER",
+  "ENRIN",
+  "GEMAROMA",
+  "GKSL",
+  "HEADSUP",
+  "INDIACEM",
+  "LEXUS",
+  "LTFOODS",
+  "MGEL",
+  "NHPC",
+  "PAYTM",
+  "RSL",
+  "SETCO",
+  "SKFINDIA",
+  "STYLAMIND",
+  "TECHNOCRAF",
+  "VMSTMT"
+ ],
+ "report": "reports/2026-11-19.md"
+}
