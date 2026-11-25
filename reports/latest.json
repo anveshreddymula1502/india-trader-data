@@ -1,12 +1,6 @@
 {
-  "date": "2026-11-24",
-  "results_due": {
-    "SETCO": "2026-11-24",
-    "LEXUS": "2026-11-24",
-    "HEADSUP": "2026-11-24",
-    "MKJEWELS": "2026-11-24",
-    "ENRIN": "2026-11-25"
-  },
-  "important": ["FLUOROCHEM","TORNTPOWER","LLOYDSME","FLAIR","HEROMOTOCO","PAVNAIND","KALPATARU","LUMINO","LEXUS","CLEDUCATE","DICIND","HEXAGON","TEAMLEASE","AXISCADES","ZYDUSLIFE"],
-  "report": "reports/2026-11-24.md"
+  "date": "2026-11-25",
+  "results_due": {"ENRIN": "2026-11-25", "SETCO": "2026-11-27"},
+  "important": ["VCL","JSLL","AXITA","TATASTEEL","LGEINDIA","SFCTECH","IXIGO","MARKOLINES","SETCO","ARIS","VIKRAN","FINEORG","LLOYDSME","CLEANMAX","EMIL","PTC","BIRLANU"],
+  "report": "reports/2026-11-25.md"
 }
